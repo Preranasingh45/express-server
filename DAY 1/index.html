@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang ="en">
+<head>
+    <title>My First Webpage </title>
+    <link rel="Stylesheet" type="text/css" href="style.css">
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="About.html"> ABOUT</a><br><br></li>
+            <li><a href="Contact.html"> CONTACT</a><br><br></li> 
+            <li><a href="Projects.html">PROJECTS</a><br><br><br><br></li> 
+        </ul>
+    </nav>
+</head>
+<body>
+    <img src ="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freepik.com%2Fphotos%2Fflower&psig=AOvVaw3DyjAQHPrv5POfktN4dj34&ust=1764696575243000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCMiarJb1nJEDFQAAAAAdAAAAABAE" alt ="Flower" width ="300"><br>
+    <img src ="https://www.istockphoto.com/photos/photo-image-art" alt="eye" width="300">
+    <p id = "demo">old text</p>
+    Input1 :<input type="number" id="num1" placeholder="Enter first number">
+    <br><br>
+    Input2 :<input type="number" id="num2" placeholder="Enter Second Number">
+    <br><br>
+    <button id ="addBtn">ADD</button>
+    <button id ="subBtn">SUBSTRACT</button>
+    <button id ="mulBtn">MULTIPLY</button>
+    <button id ="divBtn">DIVIDE</button>
+    <button onclick="changeBackgroundColor()">change Background Color</button>
+    <input type="text" id="myText" placeholder="type something....">
+    <p id="output"></p>
+    <ul id="taskList"><li> ram</li>
+    <li>rohan</li></ul>
+    <button id ="addItem()">Add Items</button>
+    <p id= "para">hello, this is javascript page having buttms and interractive pages</p>
+    <input id="taskInput" type="text" placeholder="New Task">
+    <button id= "addBtn">Add Task</button>
+    <ul id="taskList"></ul>
+    <h2 id="counter">0</h2>
+    <button onclick="increase()">+</button>
+    <button onclick="decrease()">-</button>
+    <h2 class="title"> Image Gallery</h2>
+    <div class="gallery">
+        <img src="c:\Users\dell\Downloads\WhatsApp Image 2025-08-02 at 2.41.57 PM (1).jpeg" onclick="showImage(this.src)">
+        <img src="c:\Users\dell\Downloads\WhatsApp Image 2025-08-02 at 2.41.57 PM (1).jpeg" onclick="showImage(this.src)">
+        <img src="c:\Users\dell\Downloads\WhatsApp Image 2025-08-02 at 2.41.57 PM (1).jpeg" onclick="showImage(this.src)">
+    </div>
+    <div id="preview" class="preview" onclick="closePreview()">
+        <img id="largeImage">
+    </div>    
+    <p id="result"></p>
+    <ul id="userList"></ul>
+    <script src="script.js"></script>
+</body>
+</html> 

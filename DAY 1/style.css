@@ -1,0 +1,30 @@
+body {
+    background-color: pink;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+};
+#title {
+    color: brown;
+    text-align: center; 
+    font-size: x-large;
+};
+.content{
+    width: 200px; 
+    padding: 40px40px;
+    border: 2px solid black;
+    margin: 60px;  
+};  
+.navbar{
+    background: color #2c3e2c;
+    padding: 15px40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} 
+.nav-links {
+    display: inline;
+}
+.nav-links a:hover{
+    color: #f39c12
+}
